@@ -1,4 +1,5 @@
-# Pulizia Memoria TV (`service.pulizia.memoria`)
+# KodiCleanTool-forWebOS
+Kodi Tool for clean unused files on WebOS 4.xxx devices and keep the memory free (`service.pulizia.memoria`)
 
 A Kodi service add-on that frees storage space by removing temporary files, crash logs, leftover packages, old thumbnails and add-on caches. It was written for Kodi on a rooted LG webOS TV.
 
