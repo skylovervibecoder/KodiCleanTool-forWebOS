@@ -3,7 +3,7 @@ Kodi Tool for clean unused files on WebOS 4.xxx devices and keep the memory free
 
 A Kodi service add-on that frees storage space by removing temporary files, crash logs, leftover packages, old thumbnails and add-on caches. It was written for Kodi on a rooted LG webOS TV.
 
-> **Status:** tested only against simulated files with a mocked Kodi API. It has not been tested on a real TV or a real Kodi 22 installation. Run a preview first.
+> **Status:** tested onWebOs 4.10.2-29 LG tv and Xiaomi Tv with FireOs
 
 > **Language:** the menus and settings are currently in Italian only. Italian labels are quoted below.
 
